@@ -1,0 +1,21 @@
+{
+  "cards": [
+    { "id":"bull_market","name":"Bull Market","type":"Portfolio","value":10,"quantity":5,"targeting":"Self","tags":[],"effects":[] },
+    { "id":"lozhnyy_proboy","name":"Ложный пробой","type":"Portfolio","value":-2,"quantity":5,"targeting":"Self","tags":[],"effects":[] },
+
+    { "id":"cash_position","name":"Cash Position","type":"Defense","value":0,"quantity":3,"targeting":"Self",
+      "tags":["defense_attack"],"effects":[{"op":"block_next_attack","count":1}] },
+
+    { "id":"this_is_fine","name":"This Is Fine","type":"Defense","value":0,"quantity":2,"targeting":"Self",
+      "tags":["defense_event"],"effects":[{"op":"ignore_current_event_for_self"}] },
+
+    { "id":"ddos_attack","name":"DDoS Attack","type":"Attack","value":0,"quantity":2,"targeting":"SingleOpponent",
+      "tags":[],"effects":[{"op":"set_status","key":"skip_next_turn","turns":1}] },
+
+    { "id":"black_swan","name":"Black Swan","type":"Event","value":0,"quantity":1,"targeting":"AllPlayers",
+      "tags":["negative_event"],"effects":[{"op":"remove_all_portfolio_profits","scope":"AllPlayers"}] },
+
+    { "id":"bubble","name":"Bubble","type":"Event","value":0,"quantity":1,"targeting":"AllPlayers",
+      "tags":["negative_event"],"effects":[{"op":"discard_half_hand_random","scope":"AllPlayers"}] }
+  ]
+}
